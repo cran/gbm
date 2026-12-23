@@ -2,6 +2,15 @@
 
 #### Bug fixes
 
+* Fixed `predict.gbm(single.tree = TRUE)` for multinomial models, which
+  returned incorrect predictions after the first boosting iteration and
+  could fail with an out-of-bounds tree index
+  ([Debian bug #805395](https://bugs.debian.org/805395)).
+
+# gbm 2.3.1
+
+#### Bug fixes
+
 * Fixed an uninitialized-memory read (flagged by CRAN's valgrind memory
   checks) in `CNode`'s `cN` field (number of training observations in a
   node). A tree's root node never had `cN` set explicitly; this was harmless

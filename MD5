@@ -1,8 +1,8 @@
 13d645ea5a474dec3c644512353ee958 *CHANGES
-80db36c23990eece6bc5afa11b6db62a *DESCRIPTION
+51ca80b14149c75394106eca637d1682 *DESCRIPTION
 73ed5410da67876bbccbc45fda025419 *LICENSE
-8a3be7d6e9633a3f4a89c866a98df466 *NAMESPACE
-8edcec08af17e3eec80f785f510f716b *NEWS.md
+a7a90511bef8cd2d5780886544b04763 *NAMESPACE
+5bec484208adde40e808d096ead94a04 *NEWS.md
 30015ca11f94eab451fcfa77bf7283b6 *R/basehaz.gbm.R
 3f6808cb2e1ed79239d9c2b6722399ca *R/calibrate.plot.R
 9c3034774487d6ed909c4115f0875534 *R/gbm-internals.R
@@ -25,7 +25,7 @@ b3400b409ef852a38f2c93eca941c42d *R/predict.gbm.R
 a83dfdb85f0e2d1c186e97ddb4d0cdb1 *R/utils.R
 b7c53e14f289dc6caa147cb80b381355 *R/zzz.R
 549266e8fe81e820926d9a738667aae0 *README.md
-f69c1536bf058453db689bbb28a56bfb *build/vignette.rds
+8c0dd66d45be4061318ebd5dbbb5c4bf *build/vignette.rds
 34473f8b2b3d89242031c1af2af38155 *demo/00Index
 c8111e88c09d7a1b3729b41f67b871d1 *demo/OOB-reps.R
 0b6bf4e6c515ffea8a137067f03724d7 *demo/bernoulli.R
@@ -37,7 +37,7 @@ fe8f5f9946ae5cd80cf18c033488d5c5 *demo/printExamples.R
 ac91cb39bbb7b8072ba65cf5933bcf68 *demo/robustReg.R
 d4be30b815ea45d260f483507d0a8850 *inst/doc/gbm.R
 7390af5704369eb787a8887807ae0c9b *inst/doc/gbm.Rmd
-3c2896919d442d21cb92ba86a158f1b1 *inst/doc/gbm.html
+dcbd83f4b9c80a522ee152de46dc8983 *inst/doc/gbm.html
 055bd4822b0fa0192e8252df774749f7 *man/basehaz.gbm.Rd
 63c9c494f46f5435ba5929fc6635557c *man/calibrate.plot.Rd
 c2ba2c010f3bf3b1b1d879a9a06fa263 *man/gbm-internals.Rd
@@ -77,7 +77,7 @@ ca699b9ef743d6f4c44a469a12dfc7b2 *src/gaussian.h
 44f21961b2822813b097f369748b3f86 *src/gbm.h
 c0c572eb464dae70700ffe8fdc3f6b9f *src/gbm_engine.cpp
 87f344712c06f95ca9ada358aaa3f74a *src/gbm_engine.h
-8d7a3e0f473b35308df4270c414f383d *src/gbmentry.cpp
+90f45cc4fad4e1954ebb8079fd928b85 *src/gbmentry.cpp
 381402395af0aaf3bb14b66d99242033 *src/huberized.cpp
 e2e3e25937cde555f9099b3099aecf82 *src/huberized.h
 ad0c18190ee958063e3f68564e52b204 *src/laplace.cpp
@@ -116,7 +116,7 @@ c314808bc98c2634f46ed560480717f0 *src/tree.cpp
 de14de41d54c01b5712a8d8ff85247a2 *tests/testthat/test-coxph.R
 6ce1e74276f03113d3bba6bd5d707e2a *tests/testthat/test-cross-validation.R
 3404b11894bb3bc29e8aa1260990d588 *tests/testthat/test-least-squares.R
-8ec2caffa67002266356835f8bcd316a *tests/testthat/test-multinomial.R
+19f8a1422e0c3aaa7efc21fae3f82c9b *tests/testthat/test-multinomial.R
 f5e55048ef40372c3f0167604390a339 *tests/testthat/test-regressions.R
 344ac100f31f15fbf585a5fbecd72a37 *tests/testthat/test-relative-influence.R
 7390af5704369eb787a8887807ae0c9b *vignettes/gbm.Rmd
